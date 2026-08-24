@@ -1,5 +1,5 @@
 ## Hey devs, I'm Akshita
-# 💫 About Me:
+
 💻 I’m currently working on Full Stack Development projects<br> 🤖 I’m exploring AI/ML and building AI-powered applications<br> 📊 I’m interested in Data Analytics and Data-driven solutions<br> 🌱 I’m currently learning new technologies and improving my development skills<br> 🤝 I’m looking to collaborate on Full Stack, AI/ML, and Data Analytics projects<br> ⚡ Fun fact: I enjoy turning ideas into practical projects
 
 
